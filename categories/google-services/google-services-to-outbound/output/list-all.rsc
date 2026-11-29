@@ -3,7 +3,7 @@
 # profile=google-services-to-outbound
 # List: google services combined domains + CIDR
 # RouterOS address-list: DST-GOOGLE-SERVICES-TO-OUTBOUND
-# Last update: 2026-11-28 04:53:35 UTC
+# Last update: 2026-11-29 03:53:28 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
