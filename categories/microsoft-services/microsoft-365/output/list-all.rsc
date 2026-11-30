@@ -46,7 +46,6 @@ remove [find address-list=DST-MICROSOFT-365-TO-OUTBOUND]
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=20.20.32.0/19 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=20.190.128.0/18 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=20.231.128.0/19 comment="microsoft-365-cidr" } on-error={}
-:do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=23.103.160.0/20 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=40.92.0.0/15 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=40.96.0.0/13 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=40.104.0.0/15 comment="microsoft-365-cidr" } on-error={}

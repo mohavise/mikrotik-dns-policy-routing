@@ -3,7 +3,7 @@
 # profile=microsoft-services-to-outbound
 # List: microsoft services combined domains + CIDR
 # RouterOS address-list: DST-MICROSOFT-SERVICES-TO-OUTBOUND
-# Last update: 2026-11-29 03:53:28 UTC
+# Last update: 2026-11-30 04:26:01 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -39,7 +39,6 @@ remove [find list=DST-MICROSOFT-SERVICES-TO-OUTBOUND]
 :do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=20.20.32.0/19 comment="microsoft-services-to-outbound-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=20.190.128.0/18 comment="microsoft-services-to-outbound-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=20.231.128.0/19 comment="microsoft-services-to-outbound-cidr" } on-error={}
-:do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=23.103.160.0/20 comment="microsoft-services-to-outbound-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=40.92.0.0/15 comment="microsoft-services-to-outbound-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=40.96.0.0/13 comment="microsoft-services-to-outbound-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-SERVICES-TO-OUTBOUND address=40.104.0.0/15 comment="microsoft-services-to-outbound-cidr" } on-error={}

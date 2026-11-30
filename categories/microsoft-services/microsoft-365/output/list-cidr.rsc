@@ -5,8 +5,8 @@
 # RouterOS address-list: DST-MICROSOFT-365-TO-OUTBOUND
 # Source: Microsoft 365 official endpoint web service (official-web-service)
 # Source URL: https://endpoints.office.com/endpoints/Worldwide?NoIPv6=true&ClientRequestId=6e61d94e-bd8d-4a1e-83a0-91e7d1dbf650
-# Normalized source CIDR count: 34
-# Exact collapsed CIDR count: 31
+# Normalized source CIDR count: 33
+# Exact collapsed CIDR count: 30
 # CIDRs are safely collapsed without adding addresses outside the source union
 # do-not-edit-manually
 
@@ -24,7 +24,6 @@ remove [find list=DST-MICROSOFT-365-TO-OUTBOUND]
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=20.20.32.0/19 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=20.190.128.0/18 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=20.231.128.0/19 comment="microsoft-365-cidr" } on-error={}
-:do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=23.103.160.0/20 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=40.92.0.0/15 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=40.96.0.0/13 comment="microsoft-365-cidr" } on-error={}
 :do { add list=DST-MICROSOFT-365-TO-OUTBOUND address=40.104.0.0/15 comment="microsoft-365-cidr" } on-error={}

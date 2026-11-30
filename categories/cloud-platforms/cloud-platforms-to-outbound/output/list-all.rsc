@@ -3,7 +3,7 @@
 # profile=cloud-platforms-to-outbound
 # List: cloud platforms combined domains + CIDR
 # RouterOS address-list: DST-CLOUD-PLATFORMS-TO-OUTBOUND
-# Last update: 2026-11-29 03:53:27 UTC
+# Last update: 2026-11-30 04:26:00 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
