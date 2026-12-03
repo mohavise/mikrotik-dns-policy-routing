@@ -3,7 +3,7 @@
 # profile=primary-to-outbound
 # List: Primary combined domains + CIDR
 # RouterOS address-list: DST-TO-OUTBOUND
-# Last update: 2026-12-02 18:24:08 UTC
+# Last update: 2026-12-03 22:13:55 UTC
 # do-not-edit-manually
 
 /ip firewall address-list

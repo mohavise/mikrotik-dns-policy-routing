@@ -3,7 +3,7 @@
 # profile=financial-services-to-outbound
 # List: financial services combined domains + CIDR
 # RouterOS address-list: DST-FINANCIAL-SERVICES-TO-OUTBOUND
-# Last update: 2026-12-02 18:24:07 UTC
+# Last update: 2026-12-03 22:13:54 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
