@@ -3,7 +3,7 @@
 # profile=ai-to-outbound
 # List: ai combined domains + CIDR
 # RouterOS address-list: DST-AI-TO-OUTBOUND
-# Last update: 2026-12-04 11:37:54 UTC
+# Last update: 2026-12-06 04:11:12 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -96,9 +96,11 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=13.70.126.83/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=13.71.25.29/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=13.71.93.12/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=13.75.193.255/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=13.78.35.240/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=13.78.198.12/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=13.87.67.156/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.3.97.14/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.9.6.44/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.9.39.246/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.9.65.240/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -139,6 +141,8 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=20.74.221.21/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.78.149.97/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.78.168.55/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.80.28.195/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.80.39.1/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.83.246.205/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.85.214.85/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.85.245.104/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -162,8 +166,10 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=20.98.94.72/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.100.176.238/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.101.89.121/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.102.200.13/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.106.75.64/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.107.200.148/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.110.74.146/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.110.168.101/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.113.195.227/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.113.196.40/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -174,12 +180,14 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=20.113.209.102/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.113.210.48/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.114.70.148/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.114.238.60/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.118.36.228/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.118.174.239/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.120.83.0/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.124.184.226/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.124.193.23/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.125.96.144/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.125.113.188/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.125.120.177/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.125.122.51/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.125.138.65/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -187,6 +195,7 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=20.150.145.63/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.162.96.163/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.165.41.24/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.165.49.209/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.165.148.234/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.165.155.240/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.165.158.214/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -289,6 +298,7 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=20.219.124.186/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.220.212.87/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.225.60.114/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.225.60.147/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.225.138.3/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.225.156.200/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.226.2.110/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -321,6 +331,7 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=20.230.143.90/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.234.111.90/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.236.64.56/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=20.236.106.138/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.236.141.128/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.237.207.200/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=20.240.247.233/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -388,7 +399,9 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=52.173.106.93/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=52.180.153.90/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=52.182.134.239/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=52.187.232.160/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=52.188.65.158/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=52.188.105.61/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=52.188.151.95/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=52.190.199.20/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=52.225.92.238/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -406,6 +419,7 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=52.253.109.199/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=57.154.22.182/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=57.154.34.112/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=57.154.34.216/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=57.154.40.120/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=57.154.42.34/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=57.154.51.173/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -489,6 +503,7 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=104.24.0.0/14 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=104.211.77.132/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=104.211.223.134/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=104.215.78.209/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=104.215.182.146/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=108.162.192.0/18 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=128.24.72.208/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -514,6 +529,8 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=134.138.49.233/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=134.138.50.85/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=134.138.50.120/31 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=134.138.50.163/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=134.138.50.173/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=134.138.50.190/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=134.138.50.236/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=134.138.52.114/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -530,6 +547,8 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=138.91.23.93/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=141.101.64.0/18 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=157.55.172.231/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=158.158.7.57/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=158.158.7.114/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.35.12/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.35.89/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.43.147/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -538,16 +557,21 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.50.123/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.54.76/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.72.151/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=158.158.72.175/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=158.158.72.202/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.96.28/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.98.53/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.101.5/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=158.158.104.5/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=162.158.0.0/15 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.64.0.0/13 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=172.128.34.220/31 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=172.128.34.224/31 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.132.24.11/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.166.108.88/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.167.99.101/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.169.250.133/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=172.171.96.166/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.172.179.197/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.173.91.17/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.176.115.233/32 comment="ai-to-outbound-cidr" } on-error={}
@@ -584,6 +608,7 @@ remove [find list=DST-AI-TO-OUTBOUND]
 :do { add list=DST-AI-TO-OUTBOUND address=172.202.169.179/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.202.198.115/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.202.198.128/32 comment="ai-to-outbound-cidr" } on-error={}
+:do { add list=DST-AI-TO-OUTBOUND address=172.202.200.15/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.203.39.49/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.204.24.194/32 comment="ai-to-outbound-cidr" } on-error={}
 :do { add list=DST-AI-TO-OUTBOUND address=172.204.25.108/32 comment="ai-to-outbound-cidr" } on-error={}

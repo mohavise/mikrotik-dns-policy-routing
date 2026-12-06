@@ -3,7 +3,7 @@
 # profile=messaging-to-outbound
 # List: messaging combined domains + CIDR
 # RouterOS address-list: DST-MESSAGING-TO-OUTBOUND
-# Last update: 2026-12-04 11:37:55 UTC
+# Last update: 2026-12-06 04:11:13 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
