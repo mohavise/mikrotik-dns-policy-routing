@@ -3,7 +3,7 @@
 # profile=social-media-to-outbound
 # List: social media combined domains + CIDR
 # RouterOS address-list: DST-SOCIAL-MEDIA-TO-OUTBOUND
-# Last update: 2026-12-07 04:26:24 UTC
+# Last update: 2026-12-08 08:27:59 UTC
 # do-not-edit-manually
 
 /ip firewall address-list

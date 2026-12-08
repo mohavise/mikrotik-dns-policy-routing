@@ -3,7 +3,7 @@
 # profile=primary-to-outbound
 # List: Primary combined domains + CIDR
 # RouterOS address-list: DST-TO-OUTBOUND
-# Last update: 2026-12-07 04:26:24 UTC
+# Last update: 2026-12-08 08:27:59 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -1292,7 +1292,6 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address=16.15.192.0/18 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.16.0.0/16 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.18.0.0/15 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=16.21.96.0/20 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.22.0.0/15 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.24.0.0/13 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.48.0.0/13 comment="primary-to-outbound-cidr" } on-error={}
@@ -1770,8 +1769,7 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address=40.127.128.0/17 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=40.138.216.0/22 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=40.143.64.0/21 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=40.163.0.0/22 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=40.163.4.0/23 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=40.163.0.0/21 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=40.164.0.0/14 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=40.168.224.0/21 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=40.168.255.0/24 comment="primary-to-outbound-cidr" } on-error={}
@@ -2156,7 +2154,8 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address=51.0.31.0/24 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=51.0.64.0/18 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=51.0.128.0/20 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=51.0.248.0/23 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=51.0.248.0/31 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=51.0.249.0/24 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=51.0.250.0/30 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=51.0.251.0/24 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=51.0.252.0/24 comment="primary-to-outbound-cidr" } on-error={}
@@ -3005,6 +3004,7 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address=64.113.200.0/21 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=64.113.223.0/24 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=64.187.128.0/20 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=64.190.112.0/24 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=64.232.0.0/16 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=64.233.160.0/19 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=64.236.0.0/27 comment="primary-to-outbound-cidr" } on-error={}
