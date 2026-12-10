@@ -3,7 +3,7 @@
 # profile=developer-to-outbound
 # List: developer combined domains + CIDR
 # RouterOS address-list: DST-DEVELOPER-TO-OUTBOUND
-# Last update: 2026-12-09 07:55:56 UTC
+# Last update: 2026-12-10 11:26:58 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -42,6 +42,8 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.228.31.149/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.228.31.150/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.228.31.152/32 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.232.238.80/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.232.238.192/27 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.234.31.32/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.234.31.128/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.234.47.112/28 comment="developer-to-outbound-cidr" } on-error={}
@@ -54,6 +56,11 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.249.131.163/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.249.131.164/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.249.131.166/31 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=9.235.28.112/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=9.235.30.16/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=9.235.30.32/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=9.235.83.0/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=9.235.100.0/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.6.7.16/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.26.58.32/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.26.68.64/28 comment="developer-to-outbound-cidr" } on-error={}
@@ -93,6 +100,10 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.207.73.85/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.207.73.86/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.208.89.80/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.208.91.0/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.215.35.144/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.215.35.160/27 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.215.35.192/27 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.217.135.0/31 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.217.135.4/31 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=20.233.83.145/32 comment="developer-to-outbound-cidr" } on-error={}
@@ -119,7 +130,11 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=57.155.223.240/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=57.166.80.144/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=74.158.248.0/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=74.161.57.176/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=74.161.79.192/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.112.42.64/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.112.58.144/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.112.58.160/27 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=135.235.149.144/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=140.82.112.0/20 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=143.55.64.0/20 comment="developer-to-outbound-cidr" } on-error={}
@@ -135,6 +150,7 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.182.252.136/31 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.194.155.208/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.194.218.192/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.213.77.160/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=185.199.108.0/22 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=192.30.252.0/22 comment="developer-to-outbound-cidr" } on-error={}
 

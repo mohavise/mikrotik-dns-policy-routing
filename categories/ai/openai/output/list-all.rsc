@@ -111,6 +111,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=9.160.165.137/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=9.205.24.29/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=9.205.27.108/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=9.205.27.214/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=9.205.31.3/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=9.205.31.157/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=9.205.88.233/32 comment="openai-cidr" } on-error={}
@@ -192,6 +193,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.58.186.41/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.59.119.195/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.61.69.127/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=20.63.57.32/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.63.211.30/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.63.218.125/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.65.237.43/32 comment="openai-cidr" } on-error={}
@@ -221,6 +223,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.89.101.223/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.89.130.145/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.89.216.20/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=20.89.229.203/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.89.236.125/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.89.241.218/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.92.18.45/32 comment="openai-cidr" } on-error={}
@@ -249,6 +252,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.106.100.130/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.106.124.171/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.107.200.148/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=20.108.12.222/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.110.74.146/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.110.168.101/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.192.132/32 comment="openai-cidr" } on-error={}
@@ -259,6 +263,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.202.54/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.204.227/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.205.18/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.206.83/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.206.86/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.207.178/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.113.209.102/32 comment="openai-cidr" } on-error={}
@@ -394,6 +399,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.213.235.219/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.213.240.252/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.213.249.68/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=20.214.59.74/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.214.104.72/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.214.150.207/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.214.186.125/32 comment="openai-cidr" } on-error={}
@@ -489,6 +495,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.237.159.17/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.237.181.163/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.237.207.200/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=20.237.223.82/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.240.192.70/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.240.247.233/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=20.242.22.99/32 comment="openai-cidr" } on-error={}
@@ -540,12 +547,15 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.168.125/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.175.203/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.225.131/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.225.155/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.227.17/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.238.19/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.107.238.43/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.3.148/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.3.174/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.3.178/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.3.185/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.24.47/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.81.203/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.82.1/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.84.241/32 comment="openai-cidr" } on-error={}
@@ -553,6 +563,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.89.102/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.210.160/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=51.116.220.101/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=51.124.193.231/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.140.123.35/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.140.124.30/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.140.192.106/32 comment="openai-cidr" } on-error={}
@@ -564,11 +575,13 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.148.5.163/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.150.160.195/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.150.164.49/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=52.150.192.178/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.154.179.138/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.157.77.98/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.157.177.65/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.159.141.180/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.161.44.89/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=52.173.14.148/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.173.68.32/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.173.106.93/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.176.127.161/32 comment="openai-cidr" } on-error={}
@@ -592,6 +605,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.236.51.132/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.237.113.253/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.238.209.196/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=52.241.5.84/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.241.6.99/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.243.62.231/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.243.63.233/32 comment="openai-cidr" } on-error={}
@@ -601,6 +615,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.253.104.78/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.253.109.90/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=52.253.109.199/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=52.255.236.197/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=57.154.22.182/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=57.154.34.112/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=57.154.34.216/32 comment="openai-cidr" } on-error={}
@@ -615,10 +630,12 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=57.156.64.73/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=64.236.175.115/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.155.152.41/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=68.211.146.249/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.67.93/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.70.192/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.76.47/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.131.157/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.142.180/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.176.216/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.193.248/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=68.221.200.92/32 comment="openai-cidr" } on-error={}
@@ -651,6 +668,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.7.106.15/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.152.48.241/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.152.49.125/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=74.152.49.195/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.152.64.2/31 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.152.64.218/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.152.64.238/32 comment="openai-cidr" } on-error={}
@@ -673,6 +691,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.225.219.218/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.234.73.171/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.234.97.129/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=74.235.172.182/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.248.19.80/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.248.21.91/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=74.248.21.95/32 comment="openai-cidr" } on-error={}
@@ -717,6 +736,7 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=85.211.245.237/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=85.211.247.9/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=85.211.247.42/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=85.211.248.220/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=102.37.57.54/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=103.21.244.0/22 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=103.22.200.0/22 comment="openai-cidr" } on-error={}
@@ -756,7 +776,9 @@ remove [find address-list=DST-OPENAI-TO-OUTBOUND]
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.48.201/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.48.219/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.48.220/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.49.153/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.49.186/32 comment="openai-cidr" } on-error={}
+:do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.49.195/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.49.230/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.49.233/32 comment="openai-cidr" } on-error={}
 :do { add list=DST-OPENAI-TO-OUTBOUND address=134.138.50.85/32 comment="openai-cidr" } on-error={}
