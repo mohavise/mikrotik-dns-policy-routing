@@ -3,7 +3,7 @@
 # profile=developer-to-outbound
 # List: developer combined domains + CIDR
 # RouterOS address-list: DST-DEVELOPER-TO-OUTBOUND
-# Last update: 2026-12-10 11:26:58 UTC
+# Last update: 2026-12-11 12:13:02 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -143,7 +143,11 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.130.99.48/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.130.153.16/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.130.201.80/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.131.120.80/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.134.53.0/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.134.120.128/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.139.64.112/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.170.96.144/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.182.252.130/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.182.252.133/32 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=172.182.252.135/32 comment="developer-to-outbound-cidr" } on-error={}

@@ -5,7 +5,7 @@
 # RouterOS address-list: DST-AWS-TO-OUTBOUND
 # Source: AWS official public IPv4 ranges (official-provider-feed)
 # Source URL: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Normalized source CIDR count: 8021
+# Normalized source CIDR count: 8038
 # Exact collapsed CIDR count: 1764
 # CIDRs are safely collapsed without adding addresses outside the source union
 # do-not-edit-manually
@@ -420,7 +420,8 @@ remove [find list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.194.0/23 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.198.0/24 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.200.0/26 comment="aws-cidr" } on-error={}
-:do { add list=DST-AWS-TO-OUTBOUND address=15.248.200.64/30 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=15.248.200.64/28 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=15.248.200.80/30 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.208.0/25 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.208.128/26 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.249.0.0/16 comment="aws-cidr" } on-error={}
@@ -1518,7 +1519,6 @@ remove [find list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=104.255.59.240/30 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=104.255.61.0/31 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=107.20.0.0/14 comment="aws-cidr" } on-error={}
-:do { add list=DST-AWS-TO-OUTBOUND address=107.176.0.0/15 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=108.128.0.0/13 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=108.136.0.0/14 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=108.156.0.0/14 comment="aws-cidr" } on-error={}
