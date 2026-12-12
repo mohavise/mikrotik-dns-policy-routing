@@ -3,7 +3,7 @@
 # profile=developer-to-outbound
 # List: developer combined domains + CIDR
 # RouterOS address-list: DST-DEVELOPER-TO-OUTBOUND
-# Last update: 2026-12-11 12:13:02 UTC
+# Last update: 2026-12-12 12:27:59 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
