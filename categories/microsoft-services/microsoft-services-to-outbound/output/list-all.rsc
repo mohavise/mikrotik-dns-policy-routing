@@ -3,7 +3,7 @@
 # profile=microsoft-services-to-outbound
 # List: microsoft services combined domains + CIDR
 # RouterOS address-list: DST-MICROSOFT-SERVICES-TO-OUTBOUND
-# Last update: 2026-12-14 10:56:08 UTC
+# Last update: 2026-12-15 16:57:08 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
