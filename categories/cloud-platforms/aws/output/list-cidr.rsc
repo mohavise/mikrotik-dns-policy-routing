@@ -5,8 +5,8 @@
 # RouterOS address-list: DST-AWS-TO-OUTBOUND
 # Source: AWS official public IPv4 ranges (official-provider-feed)
 # Source URL: https://ip-ranges.amazonaws.com/ip-ranges.json
-# Normalized source CIDR count: 8046
-# Exact collapsed CIDR count: 1766
+# Normalized source CIDR count: 8058
+# Exact collapsed CIDR count: 1768
 # CIDRs are safely collapsed without adding addresses outside the source union
 # do-not-edit-manually
 
@@ -18,6 +18,7 @@ remove [find list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=1.178.16.0/20 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=1.178.64.0/23 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=1.178.72.0/21 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=1.178.86.0/24 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=1.178.88.0/21 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=1.178.100.0/22 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=1.178.172.0/23 comment="aws-cidr" } on-error={}
@@ -99,8 +100,8 @@ remove [find list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=3.8.0.0/13 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=3.16.0.0/12 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=3.32.0.0/16 comment="aws-cidr" } on-error={}
-:do { add list=DST-AWS-TO-OUTBOUND address=3.33.0.0/23 comment="aws-cidr" } on-error={}
-:do { add list=DST-AWS-TO-OUTBOUND address=3.33.2.0/24 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=3.33.0.0/22 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=3.33.4.0/24 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=3.33.44.0/22 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=3.33.128.0/17 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=3.34.0.0/15 comment="aws-cidr" } on-error={}
@@ -578,8 +579,8 @@ remove [find list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=35.26.0.0/15 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=35.28.0.0/14 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=35.34.96.0/21 comment="aws-cidr" } on-error={}
-:do { add list=DST-AWS-TO-OUTBOUND address=35.34.104.0/23 comment="aws-cidr" } on-error={}
-:do { add list=DST-AWS-TO-OUTBOUND address=35.34.106.0/24 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=35.34.104.0/22 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=35.34.108.0/24 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=35.42.0.0/15 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=35.44.0.0/15 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=35.48.0.0/15 comment="aws-cidr" } on-error={}
@@ -1335,6 +1336,7 @@ remove [find list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=69.107.12.0/24 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.0/25 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.128/27 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.192/27 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.230.192.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.231.128.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.234.192.0/18 comment="aws-cidr" } on-error={}
