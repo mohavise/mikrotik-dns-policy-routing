@@ -5,13 +5,14 @@
 # RouterOS address-list: DST-GITHUB-TO-OUTBOUND
 # Source: GitHub official Meta API (official-api)
 # Source URL: https://api.github.com/meta
-# Normalized source CIDR count: 187
-# Exact collapsed CIDR count: 141
+# Normalized source CIDR count: 189
+# Exact collapsed CIDR count: 143
 # CIDRs are safely collapsed without adding addresses outside the source union
 # do-not-edit-manually
 
 /ip firewall address-list
 remove [find list=DST-GITHUB-TO-OUTBOUND]
+:do { add list=DST-GITHUB-TO-OUTBOUND address=4.149.56.144/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=4.149.173.80/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=4.158.254.48/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=4.159.108.160/28 comment="github-cidr" } on-error={}
@@ -128,6 +129,7 @@ remove [find list=DST-GITHUB-TO-OUTBOUND]
 :do { add list=DST-GITHUB-TO-OUTBOUND address=74.158.248.0/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=74.161.57.176/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=74.161.79.192/28 comment="github-cidr" } on-error={}
+:do { add list=DST-GITHUB-TO-OUTBOUND address=134.33.86.160/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=134.112.42.64/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=134.112.58.144/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=134.112.58.160/27 comment="github-cidr" } on-error={}

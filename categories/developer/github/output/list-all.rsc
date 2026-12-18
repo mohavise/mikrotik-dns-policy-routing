@@ -28,6 +28,7 @@ remove [find address-list=DST-GITHUB-TO-OUTBOUND]
 :do { add regexp="(^|.*\\.)githubusercontent\\.com$" type=FWD address-list=DST-GITHUB-TO-OUTBOUND comment="github:dns:githubusercontent.com" } on-error={}
 
 /ip firewall address-list
+:do { add list=DST-GITHUB-TO-OUTBOUND address=4.149.56.144/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=4.149.173.80/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=4.158.254.48/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=4.159.108.160/28 comment="github-cidr" } on-error={}
@@ -144,6 +145,7 @@ remove [find address-list=DST-GITHUB-TO-OUTBOUND]
 :do { add list=DST-GITHUB-TO-OUTBOUND address=74.158.248.0/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=74.161.57.176/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=74.161.79.192/28 comment="github-cidr" } on-error={}
+:do { add list=DST-GITHUB-TO-OUTBOUND address=134.33.86.160/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=134.112.42.64/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=134.112.58.144/28 comment="github-cidr" } on-error={}
 :do { add list=DST-GITHUB-TO-OUTBOUND address=134.112.58.160/27 comment="github-cidr" } on-error={}

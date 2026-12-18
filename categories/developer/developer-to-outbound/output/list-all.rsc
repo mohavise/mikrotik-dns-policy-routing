@@ -3,7 +3,7 @@
 # profile=developer-to-outbound
 # List: developer combined domains + CIDR
 # RouterOS address-list: DST-DEVELOPER-TO-OUTBOUND
-# Last update: 2026-12-17 03:26:24 UTC
+# Last update: 2026-12-18 02:38:34 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -16,6 +16,7 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address="githubcopilot.com" comment="github:seed:githubcopilot.com" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address="githubstatus.com" comment="github:seed:githubstatus.com" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address="githubusercontent.com" comment="github:seed:githubusercontent.com" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.149.56.144/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.149.173.80/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.158.254.48/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=4.159.108.160/28 comment="developer-to-outbound-cidr" } on-error={}
@@ -132,6 +133,7 @@ remove [find list=DST-DEVELOPER-TO-OUTBOUND]
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=74.158.248.0/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=74.161.57.176/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=74.161.79.192/28 comment="developer-to-outbound-cidr" } on-error={}
+:do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.33.86.160/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.112.42.64/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.112.58.144/28 comment="developer-to-outbound-cidr" } on-error={}
 :do { add list=DST-DEVELOPER-TO-OUTBOUND address=134.112.58.160/27 comment="developer-to-outbound-cidr" } on-error={}
