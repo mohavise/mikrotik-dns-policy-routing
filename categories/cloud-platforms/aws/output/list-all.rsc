@@ -424,6 +424,7 @@ remove [find address-list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.167.0/28 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.167.16/29 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.167.24/30 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=15.248.167.28/31 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.168.0/21 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.176.0/20 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=15.248.192.0/29 comment="aws-cidr" } on-error={}
@@ -733,6 +734,7 @@ remove [find address-list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=51.102.0.0/16 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=51.112.0.0/16 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=51.118.0.0/16 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=51.151.0.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=51.164.0.0/14 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=51.168.0.0/15 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=51.172.0.0/15 comment="aws-cidr" } on-error={}
@@ -1292,6 +1294,8 @@ remove [find address-list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=63.249.192.0/19 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=64.7.200.0/21 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=64.23.0.0/18 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=64.27.3.0/24 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=64.27.10.0/24 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=64.37.64.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=64.41.0.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=64.66.128.0/22 comment="aws-cidr" } on-error={}
