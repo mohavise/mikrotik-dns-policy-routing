@@ -3,7 +3,7 @@
 # profile=package-repositories-to-outbound
 # List: package repositories combined domains + CIDR
 # RouterOS address-list: DST-PACKAGE-REPOSITORIES-TO-OUTBOUND
-# Last update: 2026-12-22 04:04:18 UTC
+# Last update: 2026-12-23 03:32:01 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
