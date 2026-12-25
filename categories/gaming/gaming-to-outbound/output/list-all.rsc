@@ -3,7 +3,7 @@
 # profile=gaming-to-outbound
 # List: gaming combined domains + CIDR
 # RouterOS address-list: DST-GAMING-TO-OUTBOUND
-# Last update: 2026-12-24 03:36:48 UTC
+# Last update: 2026-12-25 03:18:03 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
