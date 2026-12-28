@@ -3,7 +3,7 @@
 # profile=ai-to-outbound
 # List: ai combined domains + CIDR
 # RouterOS address-list: DST-AI-TO-OUTBOUND
-# Last update: 2026-12-27 02:44:17 UTC
+# Last update: 2026-12-28 03:06:42 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
