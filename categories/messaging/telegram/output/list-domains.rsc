@@ -5,7 +5,7 @@
 # RouterOS address-list: DST-TELEGRAM-TO-OUTBOUND
 # Source: v2fly/domain-list-community telegram (community-maintained)
 # Source URL: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/telegram
-# Normalized source domain count: 21
+# Normalized source domain count: 22
 # Each base domain has a firewall FQDN seed plus a DNS regex learner in the same address-list
 # do-not-edit-manually
 
@@ -17,6 +17,7 @@ remove [find list=DST-TELEGRAM-TO-OUTBOUND]
 :do { add list=DST-TELEGRAM-TO-OUTBOUND address="fragment.com" comment="telegram:seed:fragment.com" } on-error={}
 :do { add list=DST-TELEGRAM-TO-OUTBOUND address="graph.org" comment="telegram:seed:graph.org" } on-error={}
 :do { add list=DST-TELEGRAM-TO-OUTBOUND address="quiz.directory" comment="telegram:seed:quiz.directory" } on-error={}
+:do { add list=DST-TELEGRAM-TO-OUTBOUND address="stel.com" comment="telegram:seed:stel.com" } on-error={}
 :do { add list=DST-TELEGRAM-TO-OUTBOUND address="t.me" comment="telegram:seed:t.me" } on-error={}
 :do { add list=DST-TELEGRAM-TO-OUTBOUND address="tdesktop.com" comment="telegram:seed:tdesktop.com" } on-error={}
 :do { add list=DST-TELEGRAM-TO-OUTBOUND address="telega.one" comment="telegram:seed:telega.one" } on-error={}
@@ -41,6 +42,7 @@ remove [find address-list=DST-TELEGRAM-TO-OUTBOUND]
 :do { add regexp="(^|.*\\.)fragment\\.com$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:fragment.com" } on-error={}
 :do { add regexp="(^|.*\\.)graph\\.org$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:graph.org" } on-error={}
 :do { add regexp="(^|.*\\.)quiz\\.directory$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:quiz.directory" } on-error={}
+:do { add regexp="(^|.*\\.)stel\\.com$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:stel.com" } on-error={}
 :do { add regexp="(^|.*\\.)t\\.me$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:t.me" } on-error={}
 :do { add regexp="(^|.*\\.)tdesktop\\.com$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:tdesktop.com" } on-error={}
 :do { add regexp="(^|.*\\.)telega\\.one$" type=FWD address-list=DST-TELEGRAM-TO-OUTBOUND comment="telegram:dns:telega.one" } on-error={}

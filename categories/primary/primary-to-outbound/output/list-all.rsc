@@ -3,7 +3,7 @@
 # profile=primary-to-outbound
 # List: Primary combined domains + CIDR
 # RouterOS address-list: DST-TO-OUTBOUND
-# Last update: 2026-12-28 03:06:43 UTC
+# Last update: 2026-12-29 04:48:50 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -135,6 +135,7 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address="steamserver.net" comment="steam:seed:steamserver.net" } on-error={}
 :do { add list=DST-TO-OUTBOUND address="steamstatic.com" comment="steam:seed:steamstatic.com" } on-error={}
 :do { add list=DST-TO-OUTBOUND address="steamusercontent.com" comment="steam:seed:steamusercontent.com" } on-error={}
+:do { add list=DST-TO-OUTBOUND address="stel.com" comment="telegram:seed:stel.com" } on-error={}
 :do { add list=DST-TO-OUTBOUND address="stripe.com" comment="openai:seed:stripe.com" } on-error={}
 :do { add list=DST-TO-OUTBOUND address="t.co" comment="x:seed:t.co" } on-error={}
 :do { add list=DST-TO-OUTBOUND address="t.me" comment="telegram:seed:t.me" } on-error={}
@@ -1329,9 +1330,8 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address=16.214.0.0/21 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.214.8.0/22 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=16.214.16.0/20 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=16.214.32.0/20 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=16.214.48.0/21 comment="primary-to-outbound-cidr" } on-error={}
-:do { add list=DST-TO-OUTBOUND address=16.214.56.0/22 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=16.214.32.0/19 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=16.214.64.0/22 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=18.34.0.0/19 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=18.34.48.0/20 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=18.34.72.0/21 comment="primary-to-outbound-cidr" } on-error={}
@@ -4974,6 +4974,7 @@ remove [find address-list=DST-TO-OUTBOUND]
 :do { add regexp="(^|.*\\.)steamserver\\.net$" type=FWD address-list=DST-TO-OUTBOUND comment="steam:dns:steamserver.net" } on-error={}
 :do { add regexp="(^|.*\\.)steamstatic\\.com$" type=FWD address-list=DST-TO-OUTBOUND comment="steam:dns:steamstatic.com" } on-error={}
 :do { add regexp="(^|.*\\.)steamusercontent\\.com$" type=FWD address-list=DST-TO-OUTBOUND comment="steam:dns:steamusercontent.com" } on-error={}
+:do { add regexp="(^|.*\\.)stel\\.com$" type=FWD address-list=DST-TO-OUTBOUND comment="telegram:dns:stel.com" } on-error={}
 :do { add regexp="(^|.*\\.)stripe\\.com$" type=FWD address-list=DST-TO-OUTBOUND comment="openai:dns:stripe.com" } on-error={}
 :do { add regexp="(^|.*\\.)t\\.co$" type=FWD address-list=DST-TO-OUTBOUND comment="x:dns:t.co" } on-error={}
 :do { add regexp="(^|.*\\.)t\\.me$" type=FWD address-list=DST-TO-OUTBOUND comment="telegram:dns:t.me" } on-error={}

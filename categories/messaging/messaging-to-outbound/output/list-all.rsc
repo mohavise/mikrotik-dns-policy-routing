@@ -3,7 +3,7 @@
 # profile=messaging-to-outbound
 # List: messaging combined domains + CIDR
 # RouterOS address-list: DST-MESSAGING-TO-OUTBOUND
-# Last update: 2026-12-28 03:06:43 UTC
+# Last update: 2026-12-29 04:48:49 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -20,6 +20,7 @@ remove [find list=DST-MESSAGING-TO-OUTBOUND]
 :do { add list=DST-MESSAGING-TO-OUTBOUND address="quiz.directory" comment="telegram:seed:quiz.directory" } on-error={}
 :do { add list=DST-MESSAGING-TO-OUTBOUND address="signal.me" comment="signal:seed:signal.me" } on-error={}
 :do { add list=DST-MESSAGING-TO-OUTBOUND address="signal.org" comment="signal:seed:signal.org" } on-error={}
+:do { add list=DST-MESSAGING-TO-OUTBOUND address="stel.com" comment="telegram:seed:stel.com" } on-error={}
 :do { add list=DST-MESSAGING-TO-OUTBOUND address="t.me" comment="telegram:seed:t.me" } on-error={}
 :do { add list=DST-MESSAGING-TO-OUTBOUND address="tdesktop.com" comment="telegram:seed:tdesktop.com" } on-error={}
 :do { add list=DST-MESSAGING-TO-OUTBOUND address="telega.one" comment="telegram:seed:telega.one" } on-error={}
@@ -94,6 +95,7 @@ remove [find address-list=DST-MESSAGING-TO-OUTBOUND]
 :do { add regexp="(^|.*\\.)quiz\\.directory$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="telegram:dns:quiz.directory" } on-error={}
 :do { add regexp="(^|.*\\.)signal\\.me$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="signal:dns:signal.me" } on-error={}
 :do { add regexp="(^|.*\\.)signal\\.org$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="signal:dns:signal.org" } on-error={}
+:do { add regexp="(^|.*\\.)stel\\.com$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="telegram:dns:stel.com" } on-error={}
 :do { add regexp="(^|.*\\.)t\\.me$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="telegram:dns:t.me" } on-error={}
 :do { add regexp="(^|.*\\.)tdesktop\\.com$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="telegram:dns:tdesktop.com" } on-error={}
 :do { add regexp="(^|.*\\.)telega\\.one$" type=FWD address-list=DST-MESSAGING-TO-OUTBOUND comment="telegram:dns:telega.one" } on-error={}
