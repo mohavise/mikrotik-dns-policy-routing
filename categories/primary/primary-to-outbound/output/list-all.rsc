@@ -3,7 +3,7 @@
 # profile=primary-to-outbound
 # List: Primary combined domains + CIDR
 # RouterOS address-list: DST-TO-OUTBOUND
-# Last update: 2026-12-31 03:48:16 UTC
+# Last update: 2027-01-01 03:55:59 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
@@ -3137,6 +3137,7 @@ remove [find list=DST-TO-OUTBOUND]
 :do { add list=DST-TO-OUTBOUND address=69.107.13.0/25 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=69.107.13.128/27 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=69.107.13.192/27 comment="primary-to-outbound-cidr" } on-error={}
+:do { add list=DST-TO-OUTBOUND address=69.107.13.224/28 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=69.171.224.0/19 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=69.230.192.0/18 comment="primary-to-outbound-cidr" } on-error={}
 :do { add list=DST-TO-OUTBOUND address=69.231.128.0/18 comment="primary-to-outbound-cidr" } on-error={}

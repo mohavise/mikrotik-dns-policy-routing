@@ -1350,6 +1350,7 @@ remove [find address-list=DST-AWS-TO-OUTBOUND]
 :do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.0/25 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.128/27 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.192/27 comment="aws-cidr" } on-error={}
+:do { add list=DST-AWS-TO-OUTBOUND address=69.107.13.224/28 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.230.192.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.231.128.0/18 comment="aws-cidr" } on-error={}
 :do { add list=DST-AWS-TO-OUTBOUND address=69.234.192.0/18 comment="aws-cidr" } on-error={}
