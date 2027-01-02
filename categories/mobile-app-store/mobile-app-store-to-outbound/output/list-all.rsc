@@ -3,7 +3,7 @@
 # profile=mobile-app-store-to-outbound
 # List: mobile app store combined domains + CIDR
 # RouterOS address-list: DST-MOBILE-APP-STORE-TO-OUTBOUND
-# Last update: 2027-01-01 03:55:58 UTC
+# Last update: 2027-01-02 03:37:31 UTC
 # do-not-edit-manually
 
 /ip firewall address-list
